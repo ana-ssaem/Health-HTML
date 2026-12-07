@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grandma’s recipe or a pill? · B2 lesson</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F1E6CC;--card:#F8F0DC;--ink:#1E1B18;--red:#D8402A;--teal:#2F6B6B;--ochre:#E3A72F;--mut:#5A5043;--onred:#F8F0DC;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1F1B17;--card:#2B2620;--ink:#F1E6CC;--red:#EE6A52;--teal:#5BB3B3;--ochre:#F0BE55;--mut:#C9BCA2;--onred:#1E1B18;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#1F1B17;--card:#2B2620;--ink:#F1E6CC;--red:#EE6A52;--teal:#5BB3B3;--ochre:#F0BE55;--mut:#C9BCA2;--onred:#1E1B18;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"PT Serif",Georgia,serif;line-height:1.5;background:var(--paper) repeating-linear-gradient(0deg,rgba(0,0,0,.03) 0 1px,transparent 1px 4px)}
+main{max-width:900px;margin:0 auto;padding:0 14px 56px}
+.poster{position:relative;overflow:hidden;background:var(--red);border:4px solid var(--ink);margin:14px 0 18px;padding:26px 16px 22px;text-align:center;box-shadow:6px 6px 0 var(--ink)}
+.poster:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 130%,rgba(227,167,38,.55) 0 6deg,transparent 6deg 12deg)}
+.poster>*{position:relative}
+h1{font:700 clamp(32px,8.5vw,64px)/1 Oswald,Impact,sans-serif;text-transform:uppercase;margin:0;color:var(--onred);text-shadow:3px 3px 0 var(--ink);letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--ochre)}
+.poster p{margin:10px 0 0;font:500 clamp(14px,3.5vw,19px) Oswald,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--onred)}
+.star{position:absolute;width:46px;height:46px;background:var(--ochre);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);top:10px;left:12px;z-index:1}
+.plan{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 18px;padding:0;list-style:none}
+.plan li{font:500 13px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;border:2px solid var(--ink);background:var(--card);padding:3px 10px}
+.sec{background:var(--card);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:16px;margin-bottom:22px}
+h2{font:700 clamp(22px,5vw,30px) Oswald,sans-serif;text-transform:uppercase;margin:0 0 10px;padding-left:12px;border-left:10px solid var(--red);letter-spacing:.03em}
+.k{font:500 12px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0}
+.mut{color:var(--mut);font-size:14.5px}
+button{font-family:inherit;color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.tags span{border:2px solid var(--ink);padding:1px 9px;font-size:14px;background:var(--paper)}
+.tags.g span{border-color:var(--teal)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.fc{perspective:700px;height:112px;border:0;background:none;padding:0;cursor:pointer}
+.fc i{position:absolute;inset:0;transition:transform .4s;transform-style:preserve-3d}
+.fc{position:relative}
+.fc.f i{transform:rotateY(180deg)}
+.fc b,.fc u{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;text-decoration:none}
+.fc b{background:var(--ochre);color:#1E1B18;font:700 20px Oswald,sans-serif;text-transform:uppercase}
+.fc u{transform:rotateY(180deg);background:var(--teal);color:#fff;font-size:13.5px;line-height:1.3}
+.talk{columns:2 260px;font-size:15px;margin:12px 0 0;padding-left:18px}
+.thermo{display:grid;gap:10px}
+.thermo input{width:100%;accent-color:var(--red);height:34px}
+.read{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.big{font:700 44px Oswald,sans-serif;color:var(--red);min-width:130px}
+.lvl{font:700 15px Oswald,sans-serif;text-transform:uppercase;padding:3px 10px;background:var(--ink);color:var(--paper);display:inline-block}
+.pt{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:16px}
+@media (max-width:620px){.pt{grid-template-columns:1fr}.art{max-width:240px}}
+.art{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--red);align-self:start}
+.art svg{display:block;width:100%;height:auto}
+.no{font:500 13px Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h3{font:700 26px Oswald,sans-serif;text-transform:uppercase;margin:0}
+.says{font-style:italic;font-size:17px;margin:6px 0;border-left:4px solid var(--ochre);padding-left:10px}
+.vit{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.vit span{border:2px solid var(--ink);padding:1px 10px;font:700 15px Oswald,sans-serif;background:var(--paper)}
+.frame{font-size:14.5px;background:var(--paper);border:2px dashed var(--ink);padding:6px 10px;margin:8px 0}
+.pick{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.pick button{flex:1 1 180px;border:3px solid var(--ink);padding:10px;font:700 16px Oswald,sans-serif;text-transform:uppercase;cursor:pointer;background:var(--card)}
+.pick button[data-v=g]{background:var(--teal);color:#fff}.pick button[data-v=d]{background:var(--red);color:var(--onred)}
+.pick button.sel{outline:4px solid var(--ochre)}
+.rev{margin-top:8px}
+.stamp{display:inline-block;font:700 20px Oswald,sans-serif;text-transform:uppercase;border:4px solid var(--red);color:var(--red);padding:2px 12px;transform:rotate(-3deg);margin:2px 0 8px}
+.stamp.g{border-color:var(--teal);color:var(--teal)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:620px){.two{grid-template-columns:1fr}}
+.cor{border:3px solid var(--ink);padding:8px 10px;font-size:14.5px}
+.cor h4{margin:0 0 3px;font:700 14px Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.cor.g h4{color:var(--teal)}.cor.m h4{color:var(--red)}
+.cor.dim{opacity:.55}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:14px;flex-wrap:wrap}
+.nav button{border:3px solid var(--ink);background:var(--ochre);color:#1E1B18;padding:7px 16px;font:700 15px Oswald,sans-serif;text-transform:uppercase;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:6px}.dots i{width:14px;height:14px;border:2px solid var(--ink);background:var(--paper)}
+.dots i.on{background:var(--ink)}.dots i.g{background:var(--teal)}.dots i.d{background:var(--red)}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0}
+.score div{border:3px solid var(--ink);padding:8px;text-align:center}
+.score b{display:block;font:700 40px Oswald,sans-serif}
+.final{border:4px double var(--ink);padding:12px 14px;margin-top:10px;font-size:17px;background:var(--paper)}
+.claim{font:700 clamp(18px,3.6vw,24px)/1.25 Oswald,sans-serif;text-transform:uppercase;text-align:center;border-top:4px solid var(--red);border-bottom:4px solid var(--red);padding:10px 6px;margin:8px 0 12px}
+.bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.bank h4{margin:0 0 4px;font:700 15px Oswald,sans-serif;text-transform:uppercase;color:var(--teal);letter-spacing:.08em}
+.chip{display:block;width:100%;text-align:left;border:2px solid var(--ink);background:var(--paper);padding:5px 10px;margin:0 0 6px;font-size:14.5px;cursor:pointer}
+.chip.on{background:var(--teal);color:#fff}
+#cnt{text-align:center;font:700 18px Oswald,sans-serif;text-transform:uppercase;margin:6px 0 0}
+.foot{text-align:center;font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header class="poster"><span class="star" aria-hidden="true"></span><h1>Grandma’s recipe <em>or</em> a pill?</h1><p>The surgery is open · English B2 · 60 minutes</p></header>
+<ul class="plan"><li>10′ words</li><li>5′ temperature</li><li>25′ patients</li><li>15′ debate</li><li>5′ wrap-up</li></ul>
+
+<section class="sec" id="words"><p class="k">Step 1 · 10 min</p><h2>The word bank</h2>
+<p class="mut">Read the symptoms aloud. Then flip the medicine cards and guess before you tap.</p>
+<div class="tags" id="sym"></div>
+<div class="cards" id="meds"></div>
+<ul class="talk" id="talk"></ul>
+<p class="k" style="margin-top:12px">Grandma’s classics</p>
+<div class="tags g" id="gran"></div>
+</section>
+
+<section class="sec" id="temp"><p class="k">Step 2 · 5 min</p><h2>How to say a temperature</h2>
+<div class="thermo"><input type="range" id="rng" min="35" max="41" step="0.1" value="38.5" aria-label="Temperature in degrees Celsius">
+<div class="read"><div class="big" id="num"></div><div><div id="say" style="font-size:18px"></div><span class="lvl" id="lvl"></span></div></div>
+<p class="mut" style="margin:0">Say it: “I’ve got a temperature of …”, “She’s running a fever”, “It’s gone up / come down”.</p></div>
+</section>
+
+<section class="sec" id="surgery"><p class="k">Step 3 · 25 min</p><h2>Doctor’s surgery</h2>
+<p class="mut">For each patient: <b>1)</b> describe the symptoms aloud (2–3 sentences, use the frame), <b>2)</b> choose a corner, <b>3)</b> read the verdict.</p>
+<div id="slide"></div>
+<div class="nav"><button id="prev">← Back</button><div class="dots" id="dots"></div><button id="next">Next →</button></div>
+<div id="results" hidden></div>
+</section>
+
+<section class="sec" id="debate"><p class="k">Step 4 · 15 min</p><h2>Debate</h2>
+<p class="claim" id="claim"></p>
+<p class="mut" style="text-align:center">Round 1: you agree (4′) · Round 2: you disagree (4′) · Round 3: your real opinion (4′) · Tap each phrase when you use it.</p>
+<div class="bank" id="bank"></div>
+<p id="cnt"></p>
+<p class="mut" style="text-align:center;margin-top:12px"><b>Wrap-up (5′):</b> In three sentences, which is wiser, grandma’s recipe or a pill? Use <i>however</i> and <i>the more …, the less …</i></p>
+</section>
+<p class="foot">A language lesson, not medical advice. In an emergency call your local emergency number.</p>
+</main>
+
+<script>
+/* ===== CONTENT: edit this block ===== */
+const SYM=["a runny nose","a blocked nose","a sore throat","a cough","sneezing","a headache","aching muscles","a temperature / a fever","chills","feeling dizzy","feeling sick (nausea)","vomiting","diarrhoea","a rash","shortness of breath","chest pain","feeling exhausted","loss of appetite"];
+const MEDS=[["tablet","You swallow it with water. “Take one tablet twice a day.”"],["capsule","A tablet in a soft shell. Easier to swallow."],["syrup","Sweet liquid, often for a cough. Measure it with a spoon."],["drops","For the eyes, ears or nose. “Two drops in each nostril.”"],["ointment","A cream you rub onto the skin."],["injection","A needle: a shot, or a jab. Given by a nurse or doctor."],["lozenge","You let it dissolve slowly in your mouth for a sore throat."],["nasal spray","You spray it into the nose to clear a blocked nose."],["inhaler","You breathe the medicine in. Common for asthma."],["sachet","A powder you mix with water, e.g. rehydration salts."],["patch","Sticks to the skin and releases medicine slowly."],["suppository","A solid medicine placed in the rectum. Common in Russia."]];
+const TALK=["What seems to be the problem?","How long have you had it?","Have you taken anything for it?","Take two tablets three times a day, after meals.","It’s over the counter. You don’t need a prescription.","It may cause side effects, such as drowsiness.","Drink plenty of fluids and get some rest.","Come back if it’s no better in a week."];
+const GRAN=["tea with honey and lemon","raspberry jam in hot tea","chicken broth","gargling with salt water","warm woollen socks","mustard plasters","cupping jars","onion and garlic","warm milk with honey"];
+const P=[
+{n:"Viktor",age:34,job:"office worker",pr:"he",say:"I’ve got a runny nose, a sore throat and I keep sneezing. It started two days ago. I feel a bit hot.",t:"37.5 °C",d:"2 days",v:"g",bg:"var(--teal)",cl:"var(--red)",hr:"#3A2A20",acc:"scarf",
+g:"Hot tea with honey and lemon, gargling with warm salt water, rest and lots of fluids.",m:"Throat lozenges. A saline nasal spray if the nose is very blocked.",why:"A mild cold. It usually clears up by itself in 7 to 10 days."},
+{n:"Galina",age:52,job:"teacher",pr:"she",say:"I woke up with a cough, a headache and aching muscles. My temperature is 38.4 and I’m completely exhausted.",t:"38.4 °C",d:"1 day",v:"g",bg:"var(--ochre)",cl:"var(--teal)",hr:"#8A6A4A",acc:"thermo",flush:1,
+g:"Bed rest, chicken broth, hot tea with raspberry jam, warm socks.",m:"Paracetamol tablets for the fever and aches. Antibiotics won’t help: flu is a virus.",why:"Flu-like illness in a healthy adult. Most people recover within a week. See a doctor if it is no better after 7 days or breathing gets hard."},
+{n:"Olya",age:29,job:"designer",pr:"she",say:"Since last night I’ve felt sick and I’ve had diarrhoea five times. I ate a kebab yesterday. I can drink water, and there’s no blood.",t:"37.2 °C",d:"1 day",v:"g",bg:"var(--red)",cl:"var(--ochre)",hr:"#2B1B14",acc:"none",
+g:"Small sips of water, weak sweet tea, plain rice, banana, toast. Rest.",m:"Oral rehydration sachets (powder dissolved in water).",why:"Mild food poisoning. See a doctor if she can’t keep fluids down, sees blood, or it lasts more than two days."},
+{n:"Pyotr",age:61,job:"driver",pr:"he",say:"I’ve got a heavy pain in my chest. It goes down my left arm. I’m sweating and I can’t catch my breath.",t:"37.0 °C",d:"30 minutes",v:"d",bg:"var(--teal)",cl:"var(--ochre)",hr:"#BDB6AA",acc:"none",flush:1,
+g:"Nothing at home will help here.",m:"Emergency: call an ambulance now. Do not wait and do not drive yourself.",why:"Chest pain spreading to the arm with sweating and breathlessness can mean a heart attack."},
+{n:"Tamara",age:70,job:"retired",pr:"she",say:"I’ve had a temperature of 39.5 for four days. I cough up yellow-green phlegm and I get out of breath walking to the kitchen.",t:"39.5 °C",d:"4 days",v:"d",bg:"var(--ochre)",cl:"var(--red)",hr:"#BDB6AA",acc:"scarf",flush:1,
+g:"Warm drinks may comfort her, but they can’t treat this.",m:"Needs an examination, maybe a chest X-ray, and antibiotics prescribed by a doctor.",why:"A very high, long fever with breathlessness in an older person could be pneumonia."},
+{n:"Sasha",age:22,job:"student",pr:"he",say:"My throat is on fire and I can hardly swallow. My glands are swollen and my temperature is 39. It’s been three days. I don’t have a cough.",t:"39.0 °C",d:"3 days",v:"d",bg:"var(--red)",cl:"var(--teal)",hr:"#2B1B14",acc:"cap",flush:1,
+g:"Gargling and warm tea ease the pain but won’t clear a bacterial infection.",m:"A doctor can do a quick throat test. Antibiotics only if it is bacterial.",why:"A high fever for three days with severe sore throat and swollen glands should be checked."},
+{n:"Lena",age:40,job:"accountant",pr:"she",say:"I’ve had a mild headache all week. I sit at the computer all day and I sleep badly. No fever, no sickness.",t:"36.7 °C",d:"1 week",v:"g",bg:"var(--teal)",cl:"var(--ochre)",hr:"#6B3F25",acc:"glasses",
+g:"Drink more water, take short walks and screen breaks, a warm compress on the neck, go to bed earlier.",m:"A simple painkiller tablet now and then, not every day.",why:"A tension headache from stress and screens. See a doctor if it becomes sudden and severe, or affects vision."},
+{n:"Boris",age:45,job:"electrician",pr:"he",say:"I’ve had a blocked nose and a mild cough for four days, but it’s getting better. No temperature.",t:"36.8 °C",d:"4 days",v:"g",bg:"var(--ochre)",cl:"var(--teal)",hr:"#4A3426",acc:"none",
+g:"Warm milk with honey, fresh air, plenty of fluids, an early night.",m:"A saline nasal spray or drops.",why:"A cold that is already improving. It will pass without any special treatment."}];
+const CLAIM="Most mild illnesses (a cold, flu-like illness, mild food poisoning) get better on their own within about a week, so pills are usually unnecessary.";
+const FACT="Fact check: this is true for healthy adults with mild symptoms. Red flags (chest pain, trouble breathing, a very high or long fever, blood, dehydration) need a doctor. Antibiotics don’t work on viruses, and tablets for fever only ease the symptoms.";
+const PH=[["Connectors",["However, …","In addition, …","As a result, …","On the other hand, …","That said, …","What’s more, …"]],["Comparisons",["The more …, the less …","The sooner …, the better.","as many … as possible","far more … than …","not as … as …","a lot less … than …"]],["Advice",["You should …","You ought to …","You don’t have to …","You’d better …","You need to …","You mustn’t …"]]];
+/* ===================================== */
+const $=s=>document.querySelector(s);
+const E=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+
+/* word bank */
+SYM.forEach(s=>$("#sym").append(E("span","",s)));
+GRAN.forEach(s=>$("#gran").append(E("span","",s)));
+MEDS.forEach(([w,d])=>{const b=E("button","fc",`<i><b>${w}</b><u>${d}</u></i>`);b.onclick=()=>b.classList.toggle("f");$("#meds").append(b)});
+TALK.forEach(t=>$("#talk").append(E("li","",t)));
+
+/* temperature */
+const W=["thirty-five","thirty-six","thirty-seven","thirty-eight","thirty-nine","forty","forty-one"],D=["zero","one","two","three","four","five","six","seven","eight","nine"];
+function temp(){const v=Math.round(+$("#rng").value*10)/10,i=Math.floor(v+1e-9),d=Math.round((v-i)*10);
+$("#num").textContent=v.toFixed(1)+" °C";
+$("#say").innerHTML=`“${W[i-35]}${d?" point "+D[d]:""} degrees” <span class="mut">(${(v*9/5+32).toFixed(1)} °F)</span>`;
+$("#lvl").textContent=v<36.1?"below normal":v<37.3?"normal":v<38?"slightly raised":v<39?"a fever":v<40?"a high fever":"very high: get help";}
+$("#rng").oninput=temp;temp();
+
+/* fig */
+const fig=p=>{const st=(f,w=3)=>`style="fill:${f};stroke:var(--ink);stroke-width:${w}"`,sk="#E8B58C",l=`style="fill:none;stroke:var(--ink);stroke-width:3"`;let a="";
+if(p.acc==="scarf")a=`<path ${st("var(--red)")} d="M50 112q30 16 60 0v16q-30 16-60 0z"/><rect ${st("var(--red)")} x="92" y="124" width="14" height="34"/>`;
+if(p.acc==="cap")a=`<path ${st("var(--teal)")} d="M48 66q4-40 32-40t32 40z"/>`;
+if(p.acc==="glasses")a=`<circle ${l} cx="68" cy="75" r="9"/><circle ${l} cx="92" cy="75" r="9"/><path ${l} d="M77 75h6"/>`;
+if(p.acc==="thermo")a=`<path d="M84 94l32-16" style="stroke:var(--ink);stroke-width:5"/><circle cx="118" cy="77" r="4" style="fill:var(--red)"/>`;
+return `<svg viewBox="0 0 160 180" role="img" aria-label="${p.n}, ${p.age}"><rect width="160" height="180" style="fill:${p.bg}"/><circle cx="130" cy="32" r="20" style="fill:var(--ochre);stroke:var(--ink);stroke-width:3"/><path ${st(p.cl)} d="M20 180v-36q0-34 60-34t60 34v36z"/><rect ${st(sk)} x="70" y="96" width="20" height="22"/><ellipse ${st(sk)} cx="80" cy="74" rx="29" ry="33"/><path ${st(p.hr)} d="M50 72q-3-44 30-44t30 44q-8-22-30-22t-30 22z"/><circle cx="68" cy="77" r="2.8" style="fill:var(--ink)"/><circle cx="92" cy="77" r="2.8" style="fill:var(--ink)"/><path ${l} d="M70 96q10-6 20 0"/>${p.flush?`<circle cx="60" cy="88" r="6" style="fill:var(--red);opacity:.5"/><circle cx="100" cy="88" r="6" style="fill:var(--red);opacity:.5"/>`:""}${a}</svg>`};
+
+/* surgery */
+let cur=0;const ans=P.map(()=>null);
+function show(){const p=P[cur],a=ans[cur];
+$("#slide").innerHTML=`<article class="pt"><div class="art">${fig(p)}</div><div><span class="no">Patient ${cur+1} of ${P.length}</span><h3>${p.n}, ${p.age}</h3><div class="mut">${p.job}</div>
+<p class="says">“${p.say}”</p><div class="vit"><span>Temperature ${p.t}</span><span>For ${p.d}</span></div>
+<p class="frame"><b>Say it:</b> ${p.pr==="he"?"He":"She"}’s suffering from ___ for ___. ${p.pr==="he"?"His":"Her"} temperature is ___. I’d recommend ___ because ___.</p>
+<div class="pick"><button data-v="g">Grandma’s recipe</button><button data-v="d">Real medicine / doctor</button></div>
+<div class="rev" id="rev"></div></div></article>`;
+document.querySelectorAll(".pick button").forEach(b=>{if(a===b.dataset.v)b.classList.add("sel");b.onclick=()=>{ans[cur]=b.dataset.v;show();dots();res()}});
+if(a)reveal(p,a);
+$("#prev").disabled=cur===0;$("#next").disabled=cur===P.length-1;dots()}
+function reveal(p,a){const ok=a===p.v,d=p.v==="d";
+$("#rev").innerHTML=`<span class="stamp ${d?"":"g"}">${d?"See a doctor":"Grandma is enough"}</span> <b>${ok?"You matched it!":"Not this time."}</b><p style="margin:2px 0 8px">${p.why}</p>
+<div class="two"><div class="cor g ${d?"dim":""}"><h4>Grandma’s corner</h4>${p.g}</div><div class="cor m ${d?"":"dim"}"><h4>Pharmacy / doctor corner</h4>${p.m}</div></div>`}
+function dots(){const x=$("#dots");x.innerHTML="";P.forEach((p,i)=>x.append(E("i",(i===cur?"on ":"")+(ans[i]?P[i].v:""))))}
+function res(){const n=ans.filter(Boolean).length,r=$("#results");if(n<P.length){r.hidden=true;return}
+const g=P.filter(p=>p.v==="g").length,d=P.length-g,m=P.filter((p,i)=>ans[i]===p.v).length;r.hidden=false;
+r.innerHTML=`<h2 style="margin-top:18px">The count</h2><div class="score"><div><b style="color:var(--teal)">${g}</b>patients: grandma’s recipe was enough</div><div><b style="color:var(--red)">${d}</b>patients: really needed a doctor</div><div><b>${m}/${P.length}</b>your matches</div></div>
+<p class="final"><b>The point:</b> ${g} out of ${P.length} patients had mild illnesses that pass by themselves. ${d} had warning signs. Say it aloud: <i>“The more serious the symptoms, the less we should rely on home remedies.”</i></p>`;
+$("#claim").textContent=CLAIM;}
+$("#prev").onclick=()=>{cur--;show()};$("#next").onclick=()=>{cur++;show()};show();
+
+/* debate */
+$("#claim").textContent="“"+CLAIM+"”";$("#claim").insertAdjacentHTML("afterend",`<p class="mut" style="text-align:center">${FACT}</p>`);
+const used=new Set();
+PH.forEach(([t,l])=>{const d=E("div","",`<h4>${t}</h4>`);l.forEach(x=>{const b=E("button","chip",x);b.onclick=()=>{b.classList.toggle("on");b.classList.contains("on")?used.add(x):used.delete(x);cnt()};d.append(b)});$("#bank").append(d)});
+function cnt(){$("#cnt").textContent=`Phrases used: ${used.size} / 6 ${used.size>=6?"★":""}`}cnt();
+</script>
+</body>
+</html>
